@@ -28,7 +28,7 @@ The objective is to strengthen practical skills in identity security, authentica
 | Lab | Topic | Status |
 | --- | --- | --- |
 | 01 | [SAML 2.0 and Single Sign-On](./01-saml-sso/README.md) | Completed |
-| 02 | OAuth 2.0 and API Permissions | Planned |
+| 02 | [OAuth 2.0 and API Permissions](02-oauth-2.0/README.md) | Completed |
 | 03 | OpenID Connect and ID Tokens | Planned |
 | 04 | Identity Federation | Planned |
 | 05 | MFA and Conditional Access | Planned |
